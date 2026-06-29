@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-blue: #1a73e8;
+  --color-brand-blue-hover: #1557b0;
+  --color-brand-light-bg: #f8f9fa;
+  --color-brand-dark-bg: #202124;
+}
+
+@layer utilities {
+  .ai-gradient {
+    background: linear-gradient(135deg, #1a73e8 0%, #8ab4f8 100%);
+  }
+
+  .glass-sidebar {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .dark .glass-sidebar {
+    background: rgba(32, 33, 36, 0.85);
+    backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /* Custom high-density theme badge colors */
+  .danger-safe {
+    background-color: #e6f4ea;
+    color: #137333;
+    border-color: #ceead6;
+  }
+  .dark .danger-safe {
+    background-color: rgba(19, 115, 51, 0.15);
+    color: #81c995;
+    border-color: rgba(129, 201, 149, 0.2);
+  }
+
+  .danger-risk {
+    background-color: #fef7e0;
+    color: #b05d00;
+    border-color: #feebc8;
+  }
+  .dark .danger-risk {
+    background-color: rgba(176, 93, 0, 0.15);
+    color: #fdd663;
+    border-color: rgba(253, 214, 99, 0.2);
+  }
+
+  .danger-critical {
+    background-color: #fce8e6;
+    color: #c5221f;
+    border-color: #fad2cf;
+  }
+  .dark .danger-critical {
+    background-color: rgba(197, 34, 31, 0.15);
+    color: #f28b82;
+    border-color: rgba(242, 139, 130, 0.2);
+  }
+
+  .danger-overdue {
+    background-color: #f3e5f5;
+    color: #4a148c;
+    border-color: #e1bee7;
+  }
+  .dark .danger-overdue {
+    background-color: rgba(74, 20, 140, 0.15);
+    color: #d7aefb;
+    border-color: rgba(215, 174, 251, 0.2);
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

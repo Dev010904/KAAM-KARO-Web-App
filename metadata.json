@@ -1,0 +1,6 @@
+{
+  "name": "KAAM KARO",
+  "description": "India's AI-powered deadline survival companion, helping students, professionals, and entrepreneurs break tasks down into daily actions and survive tight deadlines.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
